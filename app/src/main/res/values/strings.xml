@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">SmartBudget SA</string>
+    <string name="title_login">Login</string>
+    <string name="title_signup">Sign Up</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_add_expense">Add Expense</string>
+    <string name="title_history">History</string>
+    <string name="title_expense_details">Expense Details</string>
+    <string name="title_categories">Categories</string>
+    <string name="title_manage_category">Manage Category</string>
+    <string name="title_reports">Reports</string>
+    <string name="title_goals">Goals</string>
+
+    <string name="welcome_message">Welcome, %1$s!</string>
+    <string name="badge_gold">🥇 Consistent Saver Badge</string>
+    <string name="badge_silver">🥈 Budget Tracker</string>
+    <string name="badge_bronze">🥉 Budget Beginner</string>
+    <string name="badge_none">No Badge Yet</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="feature_coming_soon">%1$s feature coming soon!</string>
+    <string name="logged_out">Logged out successfully!</string>
+    <string name="expense_toast_msg">Expense: %1$s</string>
+    <string name="add_income_feature">Add Income</string>
+    <string name="profile_feature">Profile</string>
+    <string name="budgets_feature">Budgets</string>
+    <string name="settings_feature">Settings</string>
+
+    <string name="sample_balance">R2,450.00</string>
+    <string name="sample_smart_spend">R850.00</string>
+
+    <!-- Placeholder for spinner -->
+    <string-array name="categories_placeholder">
+        <item>Loading categories...</item>
+    </string-array>
+</resources>

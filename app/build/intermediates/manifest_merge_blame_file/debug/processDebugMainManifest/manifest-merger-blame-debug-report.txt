@@ -1,0 +1,240 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.smartbudgetsa"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="34" />
+9-->INJECTED
+10
+11    <permission
+11-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.smartbudgetsa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.smartbudgetsa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:4:5-81:19
+18        android:allowBackup="false"
+18-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:5:9-36
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\650e733df1c05ef84b3c46ead448064e\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+21-->INJECTED
+22        android:icon="@mipmap/ic_launcher"
+22-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:7:9-41
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:8:9-54
+25        android:supportsRtl="true"
+25-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:9:9-35
+26        android:theme="@style/Theme.SmartBudgetSA" >
+26-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:10:9-51
+27
+28        <!-- Auth Flow -->
+29        <activity
+29-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:13:9-21:20
+30            android:name="com.example.smartbudgetsa.activities.LoginActivity"
+30-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:14:13-53
+31            android:exported="true"
+31-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:15:13-36
+32            android:label="@string/title_login" >
+32-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:16:13-48
+33            <intent-filter>
+33-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:17:13-20:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:18:17-69
+34-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:18:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:19:17-77
+36-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:19:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:23:9-27:70
+40            android:name="com.example.smartbudgetsa.activities.SignUpActivity"
+40-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:24:13-54
+41            android:exported="false"
+41-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:25:13-37
+42            android:label="@string/title_signup"
+42-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:26:13-49
+43            android:parentActivityName="com.example.smartbudgetsa.activities.LoginActivity" />
+43-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:27:13-67
+44
+45        <!-- Main Dashboard -->
+46        <activity
+46-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:30:9-34:55
+47            android:name="com.example.smartbudgetsa.activities.DashboardActivity"
+47-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:31:13-57
+48            android:exported="false"
+48-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:32:13-37
+49            android:label="@string/title_dashboard"
+49-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:33:13-52
+50            android:windowSoftInputMode="adjustPan" />
+50-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:34:13-52
+51
+52        <!-- Expenses Management -->
+53        <activity
+53-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:37:9-41:74
+54            android:name="com.example.smartbudgetsa.activities.AddExpenseActivity"
+54-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:38:13-58
+55            android:exported="false"
+55-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:39:13-37
+56            android:label="@string/title_add_expense"
+56-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:40:13-54
+57            android:parentActivityName="com.example.smartbudgetsa.activities.DashboardActivity" />
+57-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:41:13-71
+58        <activity
+58-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:43:9-47:74
+59            android:name="com.example.smartbudgetsa.activities.ViewExpensesActivity"
+59-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:44:13-60
+60            android:exported="false"
+60-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:45:13-37
+61            android:label="@string/title_history"
+61-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:46:13-50
+62            android:parentActivityName="com.example.smartbudgetsa.activities.DashboardActivity" />
+62-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:47:13-71
+63        <activity
+63-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:49:9-53:77
+64            android:name="com.example.smartbudgetsa.activities.ViewExpenseDetailActivity"
+64-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:50:13-65
+65            android:exported="false"
+65-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:51:13-37
+66            android:label="@string/title_expense_details"
+66-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:52:13-58
+67            android:parentActivityName="com.example.smartbudgetsa.activities.ViewExpensesActivity" />
+67-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:53:13-74
+68
+69        <!-- Categories Management -->
+70        <activity
+70-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:56:9-60:74
+71            android:name="com.example.smartbudgetsa.activities.CategoryActivity"
+71-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:57:13-56
+72            android:exported="false"
+72-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:58:13-37
+73            android:label="@string/title_categories"
+73-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:59:13-53
+74            android:parentActivityName="com.example.smartbudgetsa.activities.DashboardActivity" />
+74-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:60:13-71
+75        <activity
+75-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:62:9-66:73
+76            android:name="com.example.smartbudgetsa.activities.ManageCategoryActivity"
+76-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:63:13-62
+77            android:exported="false"
+77-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:64:13-37
+78            android:label="@string/title_manage_category"
+78-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:65:13-58
+79            android:parentActivityName="com.example.smartbudgetsa.activities.CategoryActivity" />
+79-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:66:13-70
+80
+81        <!-- Reports & Goals -->
+82        <activity
+82-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:69:9-73:74
+83            android:name="com.example.smartbudgetsa.activities.CategoryTotalsActivity"
+83-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:70:13-62
+84            android:exported="false"
+84-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:71:13-37
+85            android:label="@string/title_reports"
+85-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:72:13-50
+86            android:parentActivityName="com.example.smartbudgetsa.activities.DashboardActivity" />
+86-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:73:13-71
+87        <activity
+87-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:75:9-79:74
+88            android:name="com.example.smartbudgetsa.activities.BudgetGoalsActivity"
+88-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:76:13-59
+89            android:exported="false"
+89-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:77:13-37
+90            android:label="@string/title_goals"
+90-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:78:13-48
+91            android:parentActivityName="com.example.smartbudgetsa.activities.DashboardActivity" />
+91-->C:\Users\Student\Desktop\SmartBudgetSA-main\app\src\main\AndroidManifest.xml:79:13-71
+92
+93        <provider
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+94            android:name="androidx.startup.InitializationProvider"
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+95            android:authorities="com.example.smartbudgetsa.androidx-startup"
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+96            android:exported="false" >
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+97            <meta-data
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+99                android:value="androidx.startup" />
+99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\f0823afe9327deab9ccb860e6e517274\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\691727f70fc2a7fb0a942bac2d56e5c7\workspace\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+101-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\691727f70fc2a7fb0a942bac2d56e5c7\workspace\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+102                android:value="androidx.startup" />
+102-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\691727f70fc2a7fb0a942bac2d56e5c7\workspace\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+103            <meta-data
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+105                android:value="androidx.startup" />
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+106        </provider>
+107
+108        <service
+108-->[androidx.room:room-runtime:2.6.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\4d9dcf50fd4f7869fb5625ad8a6edf4e\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+109            android:name="androidx.room.MultiInstanceInvalidationService"
+109-->[androidx.room:room-runtime:2.6.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\4d9dcf50fd4f7869fb5625ad8a6edf4e\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+110            android:directBootAware="true"
+110-->[androidx.room:room-runtime:2.6.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\4d9dcf50fd4f7869fb5625ad8a6edf4e\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+111            android:exported="false" />
+111-->[androidx.room:room-runtime:2.6.1] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\4d9dcf50fd4f7869fb5625ad8a6edf4e\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+112
+113        <receiver
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+114            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+115            android:directBootAware="false"
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+116            android:enabled="true"
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+117            android:exported="true"
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+118            android:permission="android.permission.DUMP" >
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+120                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+123                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+126                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+129                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Student\Desktop\Apisi\LearningUnit1\caches\9.3.1\transforms\5cf67823b17f37b1b1d64ffd86dc5850\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+130            </intent-filter>
+131        </receiver>
+132    </application>
+133
+134</manifest>
